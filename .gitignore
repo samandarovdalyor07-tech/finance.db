@@ -1,0 +1,9 @@
+# SQLite ma'lumotlar bazasi (avtomatik yaratiladi, shaxsiy ma'lumotlar)
+finance.db
+*.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
